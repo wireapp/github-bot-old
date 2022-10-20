@@ -16,14 +16,15 @@ swagger:
     - https
 
 postgres:
-  host: localhost
-  port: 5432
-  database: postgres
+  host: ${DW_POSTGRES_HOST:-localhost}
+  port: ${DW_POSTGRES_PORT:-5432}
+  database: ${DW_POSTGRES_DATABASE:-postgres}
   driver: postgresql
-  user: postgres
+  user: ${DW_POSTGRES_USER:-postgres}
   password: ${DW_POSTGRES_PASSWORD}
 
 db:
-    host: localhost
-    port: 6379 #redis
-    timeout: 5000
+  host: ${DW_REDIS_HOST:-localhost}
+  port: ${DW_REDIS_PORT:-6379} #redis
+  password: ${DW_REDIS_PASSWORD:-} #redis
+  timeout: 5000
