@@ -7,9 +7,9 @@ on:
 
 env:
   # set docker image for the service - i.e. "wire-bot/poll"
-  DOCKER_IMAGE: wire-bot/don-bot
+  DOCKER_IMAGE: wire-bot/github-bot
   # name of the service in the Dagobah - the value for label name, i.e. "polls"
-  SERVICE_NAME: don
+  SERVICE_NAME: github
 
 jobs:
   publish:
