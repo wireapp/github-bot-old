@@ -29,6 +29,9 @@ import com.wire.bots.sdk.factories.CryptoFactory;
 import com.wire.bots.sdk.factories.StorageFactory;
 import com.wire.bots.sdk.state.RedisState;
 import com.wire.bots.sdk.tools.Logger;
+import io.dropwizard.configuration.EnvironmentVariableSubstitutor;
+import io.dropwizard.configuration.SubstitutingSourceProvider;
+import io.dropwizard.setup.Bootstrap;
 import io.dropwizard.setup.Environment;
 
 import java.io.IOException;
@@ -54,6 +57,11 @@ public class Service extends Server<Config> {
     protected void initialize(Config config, Environment env) {
         Service.config = config;
         env.jersey().setUrlPattern("/github/*");
+    }
+
+    @Override
+    public void initialize(Bootstrap<Config> bootstrap) {
+        bootstrap.setConfigurationSourceProvider(new SubstitutingSourceProvider(bootstrap.getConfigurationSourceProvider(), new EnvironmentVariableSubstitutor(false)));
     }
 
     @Override
