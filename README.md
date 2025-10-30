@@ -4,6 +4,8 @@
 # GitHub Integration for Wire
 [![Build Status](https://travis-ci.org/wearezeta/github-bot.svg?branch=develop)](https://travis-ci.org/wearezeta/github-bot)
 
+A GitHub integrations bot that sends notifications to Wire when new pull requests, issues, or updates occur.
+
 ## Dependencies
  - [Lithium](https://github.com/wireapp/lithium)
 
