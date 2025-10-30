@@ -1,6 +1,5 @@
-**[{{repository.full_name}}]** Pull request **{{{pull_request.title}}}** was {{action}} by **{{pull_request.user.login}}**
+🟢 **New Pull Request Opened!** by **{{pullRequest.user.login}}**
 
-{{{pull_request.body}}}
-
-[link]({{pull_request.html_url}})
-—
+📦 **Repository:** {{repository.fullName}}
+🔖 **Title:** {{pullRequest.title}}
+🔗 **PR Link:** [#{{pullRequest.number}}]({{pullRequest.htmlUrl}})
